@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YASSO STORE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>YASSO STORE</h1>
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#shop">SHOP</a>
+        <a href="#about">ABOUT</a>
+        <button onclick="toggleCart()">BAG (<span id="cart-count">0</span>)</button>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <p>NEW COLLECTION 2026</p>
+        <h2>STYLE IS<br>YOUR IDENTITY.</h2>
+        <a href="#shop" class="main-btn">SHOP NOW</a>
+    </div>
+</section>
+
+<section class="shop" id="shop">
+    <h2>OUR COLLECTION</h2>
+    <div class="categories">
+        <button onclick="filterProducts('All')">ALL</button>
+        <button onclick="filterProducts('T-Shirts')">T-SHIRTS</button>
+        <button onclick="filterProducts('Hoodies')">HOODIES</button>
+        <button onclick="filterProducts('Pants')">PANTS</button>
+        <button onclick="filterProducts('Jeans')">JEANS</button>
+    </div>
+    <div id="products" class="products"></div>
+</section>
+
+<section id="about" class="about">
+    <h2>ABOUT YASSO</h2>
+    <p>Simple style. Strong identity. Wear your confidence.</p>
+</section>
+
+<footer>
+    <h2>YASSO STORE</h2>
+    <p>© 2026 YASSO STORE</p>
+    <div class="social-links">
+        <a href="#" target="_blank">INSTAGRAM</a>
+        <a href="#" target="_blank">TIKTOK</a>
+        <a href="#" target="_blank">FACEBOOK</a>
+        <a href="#" target="_blank">WHATSAPP</a>
+    </div>
+</footer>
+
+<div id="cart" class="cart">
+    <button onclick="toggleCart()">CLOSE ✕</button>
+    <h2>YOUR BAG</h2>
+    <div id="cart-items"></div>
+    <h3>Total: $<span id="cart-total">0</span></h3>
+    <button onclick="checkout()">CHECKOUT</button>
+</div>
+
+<div id="checkout" class="checkout">
+    <div class="checkout-box">
+        <button onclick="closeCheckout()">CLOSE ✕</button>
+        <h2>YOUR DETAILS</h2>
+        <form id="checkout-form">
+            <input id="customer-name" placeholder="Full Name" required>
+            <input id="customer-email" type="email" placeholder="Email" required>
+            <input id="customer-phone" placeholder="Phone Number" required>
+            <textarea id="customer-address" placeholder="Address" required></textarea>
+            <button type="submit">PLACE ORDER</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
