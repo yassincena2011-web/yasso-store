@@ -1,0 +1,210 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #111;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h1 {
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #111;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+button, .main-btn {
+    background: #111;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: #eee;
+}
+
+.hero p {
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: clamp(45px, 8vw, 90px);
+    line-height: 1;
+    margin-bottom: 30px;
+}
+
+.shop {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.shop h2, .about h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.categories button {
+    background: white;
+    color: black;
+    border: 1px solid black;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    text-align: left;
+}
+
+.product-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    background: #eee;
+}
+
+.product-card h3 {
+    margin: 12px 0;
+}
+
+.product-card p {
+    margin-bottom: 12px;
+}
+
+.product-card select {
+    padding: 10px;
+    margin: 5px 0;
+    width: 100%;
+}
+
+.product-card button {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.about {
+    padding: 80px 20px;
+    text-align: center;
+    background: #eee;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.cart, .checkout {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: white;
+    z-index: 100;
+    padding: 35px;
+    overflow-y: auto;
+}
+
+.cart h2, .checkout h2 {
+    margin: 25px 0;
+}
+
+.cart-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.checkout-box {
+    max-width: 450px;
+    margin: auto;
+}
+
+.checkout input, .checkout textarea {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+}
+
+.checkout form button {
+    width: 100%;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+}
